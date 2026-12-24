@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,UnusedResources">
-    <string name="gtfs_real_time_agency_vehicle_positions_url">https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime</string>
-    <string name="gtfs_real_time_agency_trip_updates_url">https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime</string>
+    <string name="gtfs_real_time_agency_url">https://zenbus.net/gtfs/rt/poll.proto?file=sa&amp;dataset=saint-hyacinthe</string>
+    <string name="gtfs_real_time_agency_vehicle_positions_url">https://zenbus.net/gtfs/rt/poll.proto?file=vp&amp;dataset=saint-hyacinthe</string>
+    <string name="gtfs_real_time_agency_trip_updates_url">https://zenbus.net/gtfs/rt/poll.proto?file=tu&amp;dataset=saint-hyacinthe</string>
 </resources>
